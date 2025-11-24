@@ -23,7 +23,8 @@ Los casos de uso identifican las acciones principales que los usuarios pueden re
 
 ## Diagrama de casos de uso
 
-<img width="1246" height="821" alt="image" src="https://github.com/user-attachments/assets/12d5b6cc-856b-4d75-a423-c342eca8557b" />
+<img width="1245" height="797" alt="image" src="https://github.com/user-attachments/assets/fdbda82d-8540-44b2-b295-0ef5ed38a786" />
+
 
 
 
