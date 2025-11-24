@@ -22,4 +22,5 @@ El modelo de datos describe cómo se almacenará y relacionará la información 
 
 ## Diagrama ER
 
-<img width="1050" height="819" alt="image" src="https://github.com/user-attachments/assets/eeea0909-8711-43e5-ac5b-a4b0bc0332d3" />
+<img width="946" height="777" alt="image" src="https://github.com/user-attachments/assets/59651aea-ddad-4dfb-aa7c-fcbd0e2c5dac" />
+
