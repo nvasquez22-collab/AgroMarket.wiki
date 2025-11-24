@@ -4,7 +4,7 @@ Este trabajo fue desarrollado de manera colaborativa como parte del proceso acad
 
 ## Integrantes del proyecto
 
-- Nelson Ariel Vásquez
+- Nelson Ariel Vasquez
 - Carlos Andrés Obeso
 
 ## Programa académico
