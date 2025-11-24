@@ -16,6 +16,4 @@ Estas clases se relacionan entre sí mediante asociaciones como agregación, com
 
 ## Diagrama de clases
 
-📌 *Aquí irá la imagen del diagrama generado en StarUML.*
-
-(Se insertará una vez el modelo esté finalizado y exportado.)
+<img width="1127" height="772" alt="image" src="https://github.com/user-attachments/assets/ee10ba74-2ff0-4c8c-878f-d798ccc98e07" />
