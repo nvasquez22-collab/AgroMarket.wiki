@@ -22,6 +22,4 @@ El modelo de datos describe cómo se almacenará y relacionará la información 
 
 ## Diagrama ER
 
-📌 *Aquí irá la imagen del modelo de datos generado en StarUML o herramienta equivalente.*
-
-(Se insertará una vez el diagrama esté finalizado y exportado.)
+<img width="1050" height="819" alt="image" src="https://github.com/user-attachments/assets/eeea0909-8711-43e5-ac5b-a4b0bc0332d3" />
